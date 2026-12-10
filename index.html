@@ -1,4 +1,3 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>QOR Services Portfolio</title>
 <meta name="claude:search" content="Portfolio for QOR Services with two sides: social media management (Instagram account work, campaigns, skills, testimonials) and website design (sample sites with desktop and phone previews). Includes an About us page, a switcher between the two services and contact details. Bold cream, blue, yellow and pink design with outlined headlines.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -100,6 +99,22 @@ a.svc{transition:transform .12s}a.svc:hover{transform:translate(-2px,-2px)}
 .filters button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:34px}
 .pc[hidden]{display:none}
+.pc .screen .bdg{position:absolute;left:10px;top:10px;z-index:2;padding:5px 11px;border:2px solid var(--ink);border-radius:999px;background:var(--yellow);font:700 11px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;pointer-events:none}
+.pc .screen .bdg.ref{background:var(--cream)}
+.cs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px}
+.csc{display:grid;gap:14px;align-content:start;padding:24px;border:2px solid var(--ink);border-radius:18px;background:var(--paper);box-shadow:6px 6px 0 var(--ink)}
+.csc h3{font:400 1.7rem/1.05 var(--disp);text-transform:uppercase}
+.csc dl{display:grid;gap:12px;margin:0}
+.csc dt{font:500 12px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.csc dd{margin:2px 0 0}
+.ph{display:inline;padding:1px 6px;background:var(--yellow);border:1.5px dashed var(--ink);border-radius:6px;font:500 .82em/1.6 var(--mono)}
+.tq{padding:26px;border:2px dashed var(--ink);border-radius:18px;background:var(--paper);display:grid;gap:14px;align-content:start}
+.tq blockquote{margin:0;font-size:1.15rem;font-weight:500}
+.tq cite{font-style:normal;font-weight:700}
+.scope{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
+.scope span{padding:7px 14px;border:2px solid var(--ink);border-radius:999px;font:700 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;background:var(--paper)}
+.scope .a{background:var(--green);color:#fff}.scope .b{background:var(--yellow)}.scope .c{background:var(--cream)}
+
 .pc .screen{position:relative;aspect-ratio:16/10.4;overflow:hidden;border:2px solid var(--ink);border-radius:16px;background:#fff;cursor:pointer;box-shadow:6px 6px 0 var(--ink);transition:transform .15s,box-shadow .15s}
 .pc .screen:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
 .pc .screen::after{content:"Open preview";position:absolute;right:12px;bottom:12px;padding:6px 12px;background:var(--yellow);border:2px solid var(--ink);border-radius:999px;font:700 12px var(--body);opacity:0;transition:opacity .15s}
@@ -111,6 +126,7 @@ a.svc{transition:transform .12s}a.svc:hover{transform:translate(-2px,-2px)}
 .sample{justify-self:start;margin-top:4px;padding:3px 11px;border:2px solid var(--ink);border-radius:999px;font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--paper)}
 .note{margin-top:34px;padding:16px 20px;border:2px dashed var(--ink);border-radius:14px;max-width:72ch;font-size:14px}
 .live{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px}
+.livec.more{background:var(--yellow);box-shadow:6px 6px 0 var(--ink);align-content:center}
 .livec{padding:22px;border:2px solid var(--ink);border-radius:18px;background:var(--paper);box-shadow:6px 6px 0 var(--green);display:grid;gap:10px}
 .steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;counter-reset:s}
 .steps li{counter-increment:s;padding:20px;border:2px solid var(--ink);border-radius:18px;background:var(--paper);box-shadow:5px 5px 0 var(--ink)}
@@ -165,6 +181,15 @@ dialog::backdrop{background:rgba(17,17,17,.72)}
 .side ul{padding-left:18px;font-size:14px;display:grid;gap:6px}
 .side .pbtn{justify-content:center}
 
+.filters.grp{margin-bottom:14px}
+.filters.grp+.filters{margin-top:0}
+.fl{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);align-self:center;margin-right:4px}
+.count{margin:6px 0 24px;color:var(--mut);font-size:14px}
+.pc .screen>img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;background:#fff}
+.sample.ref{background:var(--yellow)}
+.refnote{padding:12px 14px;border:2px dashed var(--ink);border-radius:12px;font-size:13px;background:var(--cream)}
+.stage>img{display:block;width:100%;height:auto}
+.stage.phone>img{background:#fff}
 /* mini-sites (the sample designs) */
 /* mini-sites (the sample designs) */
 .ms{container-type:inline-size;width:1200px;background:var(--b);color:var(--t);font:400 16px/1.5 'DM Sans',sans-serif}
@@ -233,7 +258,36 @@ dialog::backdrop{background:rgba(17,17,17,.72)}
 <a class="pick y" href="#social"><span class="lbl">Side one</span><strong>Social media management</strong><p>Feeds, campaigns, story highlights and creatives for brands on Instagram. See eight live accounts.</p><span class="go">See social work →</span></a>
 <a class="pick g" href="#web"><span class="lbl">Side two</span><strong>Website design</strong><p>Landing pages, business sites and online stores. Open sample sites on desktop and on a phone.</p><span class="go">See website work →</span></a>
 </div>
-<div class="facts"><div><b>8</b><span>Live brand accounts you can open</span></div><div><b>6</b><span>Website formats, each with a preview</span></div><div><b>2 rounds</b><span>Of revisions in every sprint</span></div><div><b>Mon–Sat</b><span>Support, in your time zone</span></div></div>
+<div class="facts"><div><b>8</b><span>Live brand accounts you can open</span></div><div><b>5</b><span>Live websites you can open</span></div><div><b>18</b><span>Concepts and style references. Not client work</span></div><div><b>2 rounds</b><span>Of revisions in every sprint</span></div></div>
+<div class="blk"><div class="sh"><h2 class="out h2 b">Case studies</h2><p class="lede">Three short snapshots of how we work. Client names are withheld. Figures marked as placeholders are being confirmed.</p></div>
+<div class="cs">
+<article class="csc"><span class="lbl">Case study 01 · Social media management</span><h3>Instagram &amp; brand presence</h3><dl>
+<div><dt>Context</dt><dd>A local brand needed a cohesive Instagram grid, story highlights, and consistent campaign visuals that matched its real-world identity rather than generic promotional posts.</dd></div>
+<div><dt>Deliverables</dt><dd>Content pillars, feed &amp; story highlight system, campaign creatives, and structured publishing cadence.</dd></div>
+<div><dt>Outcome</dt><dd>Cleaner brand recognition, stronger visual consistency across posts, and clearer inbound DMs/enquiries <span class="ph">[PLACEHOLDER - add % reach/engagement or DM lift]</span></dd></div></dl></article>
+<article class="csc"><span class="lbl">Case study 02 · Website design</span><h3>Website design &amp; landing experience</h3><dl>
+<div><dt>Context</dt><dd>A service-led business needed a mobile-friendly website that explained offerings clearly and routed visitors straight to enquiries without clutter.</dd></div>
+<div><dt>Deliverables</dt><dd>Responsive layout, structured service sections, mobile &amp; desktop previews, and direct WhatsApp/enquiry flow.</dd></div>
+<div><dt>Outcome</dt><dd>Faster mobile browsing, clearer service positioning, and more direct enquiry clicks <span class="ph">[PLACEHOLDER - add conversion/load/enquiry metric]</span></dd></div></dl></article>
+<article class="csc"><span class="lbl">Case study 03 · Social + web together</span><h3>End-to-end social + web alignment</h3><dl>
+<div><dt>Context</dt><dd>A growing business wanted its social media presence and website landing experience to feel like one unified brand rather than two disconnected channels.</dd></div>
+<div><dt>Deliverables</dt><dd>Cohesive visual direction across social creatives and web UI, core landing/showcase pages, and 2 sprint revision rounds.</dd></div>
+<div><dt>Outcome</dt><dd>Unified brand presentation from social click to website visit and smoother client approval cycles <span class="ph">[PLACEHOLDER - add lead/retention metric]</span></dd></div></dl></article>
+</div></div>
+<div class="blk"><div class="sh"><h2 class="out h2 y">Client words</h2><p class="lede">Two quotes to be added once confirmed with the clients.</p></div>
+<div class="cs">
+<figure class="tq" style="margin:0"><blockquote>“<span class="ph">[PLACEHOLDER: Short 2-sentence quote on communication, turnaround, and visual quality during social media or web sprints.]</span>”</blockquote><figcaption><cite><span class="ph">[Client Name]</span>, <span class="ph">[Role / Business Name]</span></cite></figcaption></figure>
+<figure class="tq" style="margin:0"><blockquote>“<span class="ph">[PLACEHOLDER: Short 2-sentence quote on how the website or social content helped present the brand clearly.]</span>”</blockquote><figcaption><cite><span class="ph">[Client Name]</span>, <span class="ph">[Role / Business Name]</span></cite></figcaption></figure>
+</div></div>
+<div class="blk"><div class="sh"><span class="lbl">Meet the founder</span></div>
+<div class="about" style="margin-top:0">
+<div class="me"><div class="fr"><img src="img/aman-rawat-2.jpg" alt="Aman Rawat, founder and CEO of QOR Services"></div><span class="bub">Aman<br>Rawat</span></div>
+<div class="said"><div>
+<p>I am the founder and CEO of QOR Services. We are a <em>social media management</em> and <em>web development</em> team who turn ideas into engaging digital visuals and footprints.</p>
+<p>We focus on structured, impactful and branded content that enhances online presence. Our work blends creativity with strategic layout thinking, so every design delivers clarity and purpose.</p>
+<p class="lbl">Aman Rawat · Founder and CEO · Dehradun, India</p>
+<p><a class="pbtn" href="#about">More about us →</a></p></div><div class="bar"></div></div>
+</div></div>
 </section>
 
 <!-- SOCIAL -->
@@ -267,12 +321,14 @@ dialog::backdrop{background:rgba(17,17,17,.72)}
 <p class="lede">Landing pages, business sites and online stores, built by vetted partners and checked by QOR before they reach you.</p></div>
 <div class="facts" style="margin-top:0"><div><b>5–10 days</b><span>Landing pages</span></div><div><b>2–4 weeks</b><span>Business sites and stores</span></div><div><b>2 rounds</b><span>Of revisions in every sprint</span></div><div><b>Mon–Sat</b><span>Support, in your time zone</span></div></div>
 
-<div class="blk" id="livewrap" hidden><div class="sh"><h2 class="out h2 b">Website projects</h2><p class="lede">Real, live sites. Open any of them and click through it yourself.</p></div><div class="live" id="live"></div></div>
+<div class="blk" id="livewrap" hidden><div class="sh"><h2 class="out h2 b">Live websites</h2><p class="lede">Shipped and online. Open any of them and click through it yourself.</p><div class="scope"><span class="a">Live client work</span></div></div><div class="live" id="live"></div></div>
 
-<div class="blk"><div class="head2"><h2 class="out h2 y">Sample designs</h2><p class="lede">Six sites in the formats clients ask for most. Open one to scroll through it on desktop or on a phone.</p></div>
-<div class="filters" id="filters" role="group" aria-label="Filter by type"></div>
+<div class="blk"><div class="head2"><h2 class="out h2 y">Concepts and style references</h2><p class="lede">This section is not client work. Browse by industry, and open any card to scroll through it.</p><div class="scope"><span class="b">QOR concept: a sample we designed</span><span class="c">Style reference: a third-party design that shows a look you can ask for</span></div></div>
+<div class="filters grp" id="filters" role="group" aria-label="Filter by industry"></div>
+<div class="filters" id="origins" role="group" aria-label="Filter by type"></div>
+<p class="count" id="count" aria-live="polite"></p>
 <div class="grid" id="grid"></div>
-<p class="note">The brands in these samples are fictional. They show design range, layout and the features we build.</p></div>
+<p class="note"><b>Not client work.</b> QOR concepts use fictional brands and show our design range. Style references are third-party designs, shown only so you can point at a look you like. None of these are QOR client projects. Our client work is in Live websites above.</p></div>
 
 <div class="blk"><div class="sh"><h2 class="out h2 p">How a site gets built</h2></div>
 <ol class="steps">
@@ -290,7 +346,7 @@ dialog::backdrop{background:rgba(17,17,17,.72)}
 <section class="v" data-view="about" hidden>
 <div class="sh"><span class="lbl">About us</span><h1 class="out h1 b">About QOR</h1></div>
 <div class="about">
-<div class="me"><div class="fr"><img src="img/aman-rawat.jpg" alt="Aman Rawat, founder and CEO of QOR Services"></div><span class="bub">Aman<br>Rawat</span></div>
+<div class="me"><div class="fr"><img src="img/aman-rawat-2.jpg" alt="Aman Rawat, founder and CEO of QOR Services"></div><span class="bub">Aman<br>Rawat</span></div>
 <div class="said"><div>
 <p>I am the founder and CEO of QOR Services. We are a <em>social media management</em> and <em>web development</em> team who turn ideas into engaging digital visuals and footprints.</p>
 <p>We focus on structured, impactful and branded content that enhances online presence. Our work blends creativity with strategic layout thinking, so every design delivers clarity and purpose.</p>
@@ -326,7 +382,7 @@ dialog::backdrop{background:rgba(17,17,17,.72)}
 <div class="r"><div class="seg" id="seg"><button type="button" data-v="desk" aria-pressed="true">Desktop</button><button type="button" data-v="phone" aria-pressed="false">Phone</button></div>
 <button class="ib" id="prev" type="button" aria-label="Previous design">←</button><button class="ib" id="next" type="button" aria-label="Next design">→</button><button class="ib" id="close" type="button" aria-label="Close preview">✕</button></div></div>
 <div class="dbody"><div class="stagewrap"><div class="stage" id="stage" tabindex="0" aria-label="Scrollable site preview"></div></div>
-<aside class="side"><p id="dblurb" style="font-size:15px"></p>
+<aside class="side"><p id="dblurb" style="font-size:15px"></p><p class="refnote" id="dnote" hidden>A third-party design shown as a style direction. It is not a QOR project.</p>
 <dl id="dl"></dl><div><p class="lbl" style="margin-bottom:8px">What it includes</p><ul id="feat"></ul></div>
 <a class="pbtn" id="dwa" href="#" target="_blank" rel="noopener">Ask for a site like this</a></aside></div>
 </dialog>
@@ -447,19 +503,48 @@ const acct=a=>`<article class="acct"><a class="im" href="${IG(a.h)}" target="_bl
 $('#a1').innerHTML=A1.map(acct).join('');$('#a2').innerHTML=A2.map(acct).join('');
 $('#skills').innerHTML=['Digital content design','Brand awareness development','Motion graphics for social media','Social feed planning','Visual storytelling','Branding system'].map(x=>`<span class="chip">${x}</span>`).join('');
 $('#extra').innerHTML=['Social media advertisements','Story templates and covers','Launch announcement graphics','Seasonal campaign designs','Product highlight visuals','Web presence development'].map(x=>`<span class="chip">${x}</span>`).join('');
-if(LIVE.length){$('#livewrap').hidden=false;$('#live').innerHTML=LIVE.map(l=>`<article class="livec"><span class="lbl">${l.type}</span><h3 class="out h3">${l.name}</h3><p>${l.blurb}</p><a class="pbtn g s" style="justify-self:start" href="${l.url}" target="_blank" rel="noopener">Visit live site ↗</a></article>`).join('')}
+if(LIVE.length){$('#livewrap').hidden=false;$('#live').innerHTML=LIVE.map(l=>`<article class="livec"><span class="lbl">${l.type}</span><h3 class="out h3">${l.name}</h3><p>${l.blurb}</p><a class="pbtn g s" style="justify-self:start" href="${l.url}" target="_blank" rel="noopener">Visit live site ↗</a></article>`).join('')+`<article class="livec more"><span class="lbl">And many more</span><b style="font:400 clamp(3.6rem,8vw,5.4rem)/1 var(--disp)">20+</b><p>More websites to look at. Ask for the full list with live links.</p><a class="pbtn s" style="justify-self:start" href="https://wa.me/917217002803?text=Hi%20QOR%20Services%2C%20please%20share%20the%20full%20list%20of%20your%20website%20projects." target="_blank" rel="noopener">Ask for the full list</a></article>`}
 
 /* website samples grid and filters */
-const waFor=p=>'https://wa.me/917217002803?text='+encodeURIComponent('Hi QOR Services, I would like a website like '+p.name+' ('+p.type+').');
-const types=['All',...new Set(P.map(p=>p.type))];
-$('#filters').innerHTML=types.map((t,i)=>`<button type="button" data-t="${t}" aria-pressed="${i===0}">${t}</button>`).join('');
-$('#grid').innerHTML=P.map((p,i)=>`<article class="pc" data-type="${p.type}"><div class="screen" role="button" tabindex="0" data-i="${i}" aria-label="Open preview of ${p.name}"><div class="ms" aria-hidden="true" style="${p.vars}">${p.html}</div></div><div class="meta"><span class="lbl">${p.type}</span><h3>${p.name}</h3><p>${p.blurb}</p><span class="sample">Sample design</span></div></article>`).join('');
-$('#filters').onclick=e=>{const t=e.target.dataset.t;if(!t)return;
- document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));
- document.querySelectorAll('#grid article').forEach(a=>a.hidden=!(t==='All'||a.dataset.type===t));fit()};
-function fit(){document.querySelectorAll('.screen').forEach(s=>{const w=s.clientWidth;if(w)s.firstElementChild.style.zoom=w/1200})}
-if('ResizeObserver' in window){const ro=new ResizeObserver(fit);document.querySelectorAll('.screen').forEach(s=>ro.observe(s))}
-addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);
+const waFor=p=>'https://wa.me/917217002803?text='+encodeURIComponent(p.origin==='ref'?'Hi QOR Services, I would like a website in the style of '+p.name+' ('+p.cat+').':'Hi QOR Services, I would like a website like '+p.name+' ('+p.type+').');
+const CATS=['Food & drink','Retail & products','Services & local','Corporate','Creative & brand','Software'];
+const CATOF={'Himal Roast':'Food & drink','Ridgeline Advisory':'Corporate','Thread & Tide':'Retail & products','Doon Dental Care':'Services & local','Orbit Ops':'Software','Studio Kaal':'Creative & brand'};
+P.forEach(p=>{p.cat=CATOF[p.name];p.origin='qor'});
+const R=[
+{name:'Morrow Coffee',cat:'Food & drink',type:'Online store',img:'morrow',kind:'page',blurb:'A coffee shop home page with a featured bag, a subscribe-and-save offer and shop-by-brew tiles.',feat:['Announcement bar and rounded navigation','Hero with product shot and staff-favourite badge','Featured product card with price and add button','Subscription offer and rating stats','Shop-by-brew category tiles']},
+{name:'Starbucks Seasonal Drinks',cat:'Food & drink',type:'Campaign page',img:'starbucks',kind:'page',blurb:'A seasonal drinks page with one focused product card for size, milk and drink options.',feat:['Seasonal headline and rewards link','Product row with a highlighted item','Size, milk and drink selectors','Add-to-basket button on the active card']},
+{name:'Taco Bell Ordering App',cat:'Food & drink',type:'Mobile app',img:'tacobell',kind:'app',blurb:'A food ordering app screen with a promo banner, category icons and popular picks.',feat:['Search and filter bar','Promo banner with order button','Category icons and popular picks with ratings','Offer card and bottom tab bar']},
+{name:'Fruit & Nut Store',cat:'Food & drink',type:'Online store',img:'fruitnut',kind:'page',blurb:'A bright shop page for dried fruit, nuts and juices, led by large product photography.',feat:['Full-width hero with product photography','Product cards with price and buy button','Story and sourcing sections','Juice and gift-pack highlight']},
+{name:'Norden Outerwear',cat:'Retail & products',type:'Online store',img:'norden',kind:'page',blurb:'A quiet, type-led store front for technical outerwear, with the products hung on a rail.',feat:['Large headline on a topographic pattern','Product row on a clothes rail','Minimal navigation with a Buy Now button','Shop Jackets link']},
+{name:'lab. Streetwear',cat:'Retail & products',type:'Brand site',img:'lab',kind:'page',blurb:'A bold fashion brand site with one product in focus and the desktop and phone layouts side by side.',feat:['Oversized wordmark and single product focus','Desktop and phone layouts shown together','Orange accent block with large photography','Exhibition and shop links']},
+{name:'Skot Electric Moped',cat:'Retail & products',type:'Product page',img:'skot',kind:'page',blurb:'A product launch page for an electric moped: a large hero, model details and a rating strip.',feat:['Large product hero with headline','Model details and a model switcher','Review count and rating strip','Cart and contact buttons in the header']},
+{name:'Tattooist X',cat:'Services & local',type:'Studio site',img:'tattooistx',kind:'page',blurb:'A dark studio site with a booking button repeated down the page and priced services.',feat:['Hero with studio name and Book now','Why choose us with two image blocks','Service cards with starting prices','Repeated booking buttons']},
+{name:'Flowform Interiors',cat:'Services & local',type:'Studio site',img:'flowform',kind:'page',blurb:'An architecture and interior studio site: a full-bleed building hero, a rounded about panel and a selected-projects viewer.',feat:['Full-bleed hero with a large light headline','Rounded about panel with four feature tiles','Selected projects list with a large preview card','Project details: size, completion and client']},
+{name:'First Transport',cat:'Corporate',type:'Company site',img:'firsttransport',kind:'page',blurb:'A heavy haulage company site with a full-width truck photo, a bold headline and three headline numbers.',feat:['Full-width photo hero with a bold headline','Contact Us and Learn More buttons','Three key numbers: employment, clients, tonnes moved','Simple navigation with a Join Us button']},
+{name:'Qlick Art Gallery',cat:'Creative & brand',type:'Gallery landing page',img:'qlick',kind:'page',blurb:'A gallery landing page with a mixed-type headline and a curved three-image band.',feat:['Centred headline with mixed type','Pill navigation with an Explore button','Three-image gallery band','Curved image crop']},
+{name:'Botanical Wellness',cat:'Creative & brand',type:'Brand landing page',img:'botanical',kind:'page',blurb:'A nature-led brand page in greens and browns, with a feature panel and a tile grid.',feat:['Full-width leaf hero with a call to action','Four-icon feature panel','Tile grid in earth tones','Photo tile mixed with card tiles']}
+];
+R.forEach(r=>{r.origin='ref'});
+const ALL=[...P,...R].sort((x,y)=>(CATS.indexOf(x.cat)-CATS.indexOf(y.cat))||((x.origin==='qor'?0:1)-(y.origin==='qor'?0:1)));
+let fc='All',fo='All';
+$('#filters').innerHTML=['All',...CATS].map(t=>`<button type="button" data-t="${t}" aria-pressed="${t==='All'}">${t}</button>`).join('');
+$('#origins').innerHTML='<span class="fl">Show</span>'+[['All','All'],['qor','QOR concepts'],['ref','Style references']].map(([v,l])=>`<button type="button" data-o="${v}" aria-pressed="${v==='All'}">${l}</button>`).join('');
+$('#grid').innerHTML=ALL.map((p,i)=>{
+ const ref=p.origin==='ref';
+ const inner=ref?`<img src="img/ref-${p.img}.jpg" alt="${p.name} website design" loading="lazy">`:`<div class="ms" aria-hidden="true" style="${p.vars}">${p.html}</div>`;
+ return `<article class="pc" data-cat="${p.cat}" data-o="${p.origin}"><div class="screen${ref?' ref':''}" role="button" tabindex="0" data-i="${i}" aria-label="Open preview of ${p.name}">${inner}<span class="bdg${ref?' ref':''}">${ref?'Style reference':'QOR concept'}</span></div><div class="meta"><span class="lbl">${p.cat} · ${p.type}</span><h3>${p.name}</h3><p>${p.blurb}</p><span class="sample${ref?' ref':''}">${ref?'Style reference · not client work':'QOR concept · not client work'}</span></div></article>`}).join('');
+function applyFilters(){
+ let n=0;
+ document.querySelectorAll('#grid article').forEach(a=>{const ok=(fc==='All'||a.dataset.cat===fc)&&(fo==='All'||a.dataset.o===fo);a.hidden=!ok;if(ok)n++});
+ let nq=0,nr=0;document.querySelectorAll('#grid article:not([hidden])').forEach(a=>{a.dataset.o==='qor'?nq++:nr++});
+ $('#count').textContent=n+(n===1?' design':' designs')+' · '+nq+' QOR concept'+(nq===1?'':'s')+' · '+nr+' style reference'+(nr===1?'':'s');
+ fit();
+}
+$('#filters').onclick=e=>{const t=e.target.dataset.t;if(!t)return;fc=t;document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));applyFilters()};
+$('#origins').onclick=e=>{const o=e.target.dataset.o;if(!o)return;fo=o;document.querySelectorAll('#origins button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===o));applyFilters()};
+function fit(){document.querySelectorAll('.screen:not(.ref)').forEach(s=>{const w=s.clientWidth;if(w)s.firstElementChild.style.zoom=w/1200})}
+if('ResizeObserver' in window){const ro=new ResizeObserver(fit);document.querySelectorAll('.screen:not(.ref)').forEach(s=>ro.observe(s))}
+addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);applyFilters();
 
 /* routing between Home, Social Media, Websites and About */
 const VIEWS=['home','social','web','about'];
@@ -479,11 +564,13 @@ document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g
 /* preview dialog */
 const dlg=$('#dlg'),stage=$('#stage');let cur=0,view='desk';
 function render(){
- const p=P[cur];
- $('#dtype').textContent=p.type;$('#dname').textContent=p.name;$('#dblurb').textContent=p.blurb;
- $('#dl').innerHTML=`<dt>Pages</dt><dd>${p.pages}</dd><dt>Typical turnaround</dt><dd>${p.time}</dd><dt>Revisions</dt><dd>2 rounds</dd>`;
+ const p=ALL[cur],ref=p.origin==='ref';
+ $('#dtype').textContent=p.cat+' · '+p.type;$('#dname').textContent=p.name;$('#dblurb').textContent=p.blurb;
+ $('#dnote').hidden=!ref;$('#seg').hidden=ref;
+ $('#dl').innerHTML=ref?`<dt>Industry</dt><dd>${p.cat}</dd><dt>Format</dt><dd>${p.type}</dd><dt>Shown as</dt><dd>Style reference, not a QOR client project</dd>`:`<dt>Pages</dt><dd>${p.pages}</dd><dt>Typical turnaround</dt><dd>${p.time}</dd><dt>Revisions</dt><dd>2 rounds</dd>`;
  $('#feat').innerHTML=p.feat.map(f=>`<li>${f}</li>`).join('');
- $('#dwa').href=waFor(p);
+ $('#dwa').href=waFor(p);$('#dwa').textContent=ref?'Ask for a site in this style':'Ask for a site like this';
+ if(ref){stage.classList.toggle('phone',p.kind==='app');stage.innerHTML=`<img src="img/ref-${p.img}.jpg" alt="${p.name} website design">`;stage.scrollTop=0;return}
  stage.classList.toggle('phone',view==='phone');
  stage.innerHTML=`<div class="ms" style="${p.vars}">${p.html}</div>`;
  const ms=stage.firstElementChild;ms.style.pointerEvents='none';
@@ -492,12 +579,14 @@ function render(){
  stage.scrollTop=0;
  document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view));
 }
-function open(i){cur=(i+P.length)%P.length;if(!dlg.open){dlg.showModal();document.body.style.overflow='hidden'}render()}
+function vis(){return [...document.querySelectorAll('#grid article')].filter(a=>!a.hidden).map(a=>+a.querySelector('.screen').dataset.i)}
+function open(i){cur=i;if(!dlg.open){dlg.showModal();document.body.style.overflow='hidden'}render()}
+function step(d){const v=vis();if(!v.length)return;let k=v.indexOf(cur);k=k<0?0:(k+d+v.length)%v.length;open(v[k])}
 $('#grid').addEventListener('click',e=>{const s=e.target.closest('.screen');if(s)open(+s.dataset.i)});
 $('#grid').addEventListener('keydown',e=>{const s=e.target.closest('.screen');if(s&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(+s.dataset.i)}});
 $('#seg').onclick=e=>{if(e.target.dataset.v){view=e.target.dataset.v;render()}};
-$('#prev').onclick=()=>open(cur-1);$('#next').onclick=()=>open(cur+1);$('#close').onclick=()=>dlg.close();
-dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&e.target.tagName!=='BUTTON')open(cur+1);if(e.key==='ArrowLeft'&&e.target.tagName!=='BUTTON')open(cur-1)});
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);$('#close').onclick=()=>dlg.close();
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&e.target.tagName!=='BUTTON')step(1);if(e.key==='ArrowLeft'&&e.target.tagName!=='BUTTON')step(-1)});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 dlg.addEventListener('close',()=>{document.body.style.overflow=''});
 addEventListener('resize',()=>{if(dlg.open)render()});
@@ -508,5 +597,3 @@ document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{
  try{await navigator.clipboard.writeText(t);ok=true}catch(e){const r=document.createRange();r.selectNodeContents(b.parentNode.firstChild);const s=getSelection();s.removeAllRanges();s.addRange(r)}
  b.textContent=ok?'Copied':'Select it';setTimeout(()=>b.textContent='Copy',2000)});
 </script>
-
-</body></html>
